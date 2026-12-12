@@ -1,0 +1,6 @@
+{
+  "name": "QueryRouter API",
+  "description": "Multi-tool research agent API powered by OpenRouter gpt-4o-mini with DuckDuckGo, Wikipedia, arXiv, and PubMed tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
